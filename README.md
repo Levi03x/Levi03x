@@ -1,6 +1,6 @@
 ### Hi, I'm Jubril Dare
 
-I study **Cybersecurity at LAUTECH (2021–2026) and focus on offensive security fundamentals, network analysis, and AI red teaming.
+I study **Cybersecurity at LAUTECH (2021–2026)** and focus on offensive security fundamentals, network analysis, and AI red teaming.
 
 #### What I'm Working On
 - **Offensive Security Labs:** Active reconnaissance (Nmap), service enumeration, vulnerability analysis and exploitation in Kali Linux.
